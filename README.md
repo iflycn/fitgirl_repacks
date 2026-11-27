@@ -10,17 +10,17 @@
 [https://iflycn.github.io/fitgirl_repacks/](https://iflycn.github.io/fitgirl_repacks/)
 
 ## 更新
-最后更新时间 `2026-11-20`，共 `6947` 款游戏。
-- Revenge of the Mage – v1.0.0_301
-- Disney Dreamlight Valley: Ultimate Edition – v1.26.1.633 + 5 DLCs
-- Dice Hoarder
-- Chained Beasts – v1.0.1
-- Crusader Kings III: Collection, v1.21.0 (Florin) + 36 DLCs + Windows 7 Fix
-- Shipping Store Simulator 2037 – v1.0.5
-- Ticket to Ride: Complete Your Journey Bundle – v1.11.3-766920 + 16 DLCs/Bonuses
-- BrokenLore: DON’T LIE + Bonus OST
-- Black Mesa: Definitive Edition – Build 26713286
-- Saloon Simulator – v1.0-17904
+最后更新时间 `2026-11-27`，共 `6965` 款游戏。
+- Hotel Architect – v1.1.0.15 + DLC
+- Hope in the City – v1.1.0.0
+- Enotria: The Last Song – v1.011.29684
+- WE ARE FOOTBALL 2027 – v4.04
+- Tunguska: The Visitation – Complete Collectors’ Edition, v1.98-1 + 7 DLCs
+- Virtue and a Sledgehammer – v1.0.0r6373
+- Toto’s Journey – v1.0.8.0
+- The Strange City – v1.1
+- Tape to Tape – v1.0.0-CS 13980
+- Nightmare Frontier: Complete Bundle, v1.1.0.1814 + DLC
 - ……
 
 ## 感谢
