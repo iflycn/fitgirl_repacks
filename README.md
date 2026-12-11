@@ -10,17 +10,17 @@
 [https://iflycn.github.io/fitgirl_repacks/](https://iflycn.github.io/fitgirl_repacks/)
 
 ## 更新
-最后更新时间 `2026-12-04`，共 `6984` 款游戏。
-- John Carpenter’s Toxic Commando – Blood Edition, v4.0 + 3 DLCs
-- Curse of Resthaven – v1.0.2354 + Bonus Content
-- Aeterna Noctis: Ultimate Edition – v3.11.0 + 6 DLCs/Bonuses
-- Grand Theft Auto VI – v1.0.2.1 Xbox Series Recompile + Americas Launcher
-- Warhammer 40,000: Dawn of War IV
-- Dungeon Defenders: Ultimate Collection – v10.10.0 + 51 DLCs
-- Taenera’s Offer – v1.0.0.7
-- Forbidden Solitaire: Deluxe Edition – v1.08 + 2 DLCs/Bonuses
-- Annihilated + Bonus OST
-- Eastern Era – v1.3.8 + Bonus OST
+最后更新时间 `2026-12-11`，共 `6998` 款游戏。
+- Don’t Fret – v6255
+- Professor Layton and the New World of Steam
+- Kingdom Two Crowns: Pharaoh Edition, v2.4.6 + 9 DLCs/Bonuses
+- Guns of Eschaton: Pay to Lose Edition – v108142 + DLC
+- Factorio – v2.1.25 (Build 88022) + Space Age DLC + Bonus Soundtracks
+- The Journey Home
+- FINAL FANTASY RESONANCE: Digital Deluxe Edition – v1.0.1.0 + 3 DLCs
+- Theos: Cities Of Myth – v0.2.7296
+- Autobahn Police Simulator 4: International Edition – v1.0.3.14544 + 7 DLCs
+- Aksun
 - ……
 
 ## 感谢
