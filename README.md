@@ -10,17 +10,17 @@
 [https://iflycn.github.io/fitgirl_repacks/](https://iflycn.github.io/fitgirl_repacks/)
 
 ## 更新
-最后更新时间 `2026-12-11`，共 `6998` 款游戏。
-- Don’t Fret – v6255
-- Professor Layton and the New World of Steam
-- Kingdom Two Crowns: Pharaoh Edition, v2.4.6 + 9 DLCs/Bonuses
-- Guns of Eschaton: Pay to Lose Edition – v108142 + DLC
-- Factorio – v2.1.25 (Build 88022) + Space Age DLC + Bonus Soundtracks
-- The Journey Home
-- FINAL FANTASY RESONANCE: Digital Deluxe Edition – v1.0.1.0 + 3 DLCs
-- Theos: Cities Of Myth – v0.2.7296
-- Autobahn Police Simulator 4: International Edition – v1.0.3.14544 + 7 DLCs
-- Aksun
+最后更新时间 `2026-12-25`，共 `7023` 款游戏。
+- Novus Orbis + Bonus OST
+- ACE COMBAT 8: WINGS OF THEVE – Build 26581806 + 4 DLCs [Monkey Repack]
+- Abyssal Lapidary – v1.0.4
+- SimRail: The Railway Simulator, v17.12.2026 + 8 DLCs
+- Dawn Apart
+- TROUBLESHOOTER: Complete Collection – Build 27224975 + 20 DLCs/Bonuses
+- PBA Pro Bowling 2027: Legend Edition – v1.1.2 + 5 DLCs
+- Ledgerbound: Deluxe Supporter Edition – v1.1.5 + 4 DLCs/Bonuses
+- Heavy Cargo – The Truck Simulator, v1.4.0.20261020 + 4 DLCs
+- Chief? About That File… – v1.1.0
 - ……
 
 ## 感谢
